@@ -1,0 +1,11 @@
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\bin\Debug\net9.0\TiendaProductos.Dominio.deps.json
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\bin\Debug\net9.0\TiendaProductos.Dominio.dll
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\bin\Debug\net9.0\TiendaProductos.Dominio.pdb
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\TiendaProductos.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\TiendaProductos.Dominio.AssemblyInfoInputs.cache
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\TiendaProductos.Dominio.AssemblyInfo.cs
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\TiendaProductos.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\TiendaProductos.Dominio.dll
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\refint\TiendaProductos.Dominio.dll
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\TiendaProductos.Dominio.pdb
+C:\Users\Soto\Desktop\prueba2\Core\TiendaProductos.Dominio\obj\Debug\net9.0\ref\TiendaProductos.Dominio.dll
